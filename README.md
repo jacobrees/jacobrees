@@ -9,7 +9,7 @@ Alongside development, I’m deeply passionate about guitar and music technology
 - 💬 Ask me about anything!
 - 📫 How to reach me: [![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/jacob-rees/)
 - 🖥️ Check out my Portfolio! [![Portfolio](https://img.shields.io/badge/Jacob--Rees-Portfolio-brightgreen)](https://jacobreesdev.netlify.app/)
-- 🎸 Fun fact: playing the guitar is scientifically proven to be beneficial for your brain!
+- 🎸 Fun fact: playing a musical instrument is scientifically proven to be beneficial for your brain!
 
 
 ## 🔧 Technologies & Tools
